@@ -1,0 +1,967 @@
+:root {
+  --cam-oro: #ffb400;
+  --cam-oro-oscuro: #e09a00;
+  --cam-negro: #050505;
+  --cam-gris-oscuro: #121212;
+  --cam-gris: #1f1f1f;
+  --cam-borde: #2d2d2d;
+  --cam-texto: #ededed;
+  --cam-texto-suave: #cfcfcf;
+  --cam-blanco: #ffffff;
+
+  --radio: 12px;
+  --sombra: 0 20px 40px rgba(0, 0, 0, 0.35);
+  --max-width: 1200px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--cam-negro);
+  color: var(--cam-texto);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+.contenedor {
+  width: min(92%, var(--max-width));
+  margin: 0 auto;
+}
+
+/* HEADER */
+
+.public-header {
+  background: var(--cam-negro);
+  border-bottom: 1px solid var(--cam-borde);
+}
+
+.public-header__overlay {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.95), rgba(0, 0, 0, 0.75));
+}
+
+.public-header__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 0;
+}
+
+.public-logo {
+  color: var(--cam-oro);
+  font-size: 2.4rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.public-logo img {
+  width: 150px;
+  height: auto;
+}
+
+.public-nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.public-nav a {
+  color: var(--cam-texto);
+  font-weight: 600;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.public-nav a:hover {
+  color: var(--cam-oro);
+}
+
+.public-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 0;
+  height: 2px;
+  background: var(--cam-oro);
+  transition: width 0.3s ease;
+}
+
+.public-nav a:hover::after {
+  width: 100%;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--cam-oro);
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/*==========================
+HEADER
+==========================*/
+
+.public-brand {
+  display: flex;
+
+  align-items: center;
+
+  gap: 1.5rem;
+}
+
+.public-brand img {
+  width: 135px;
+}
+
+.public-brand__texto h1 {
+  color: var(--cam-oro);
+
+  font-size: 2.2rem;
+
+  font-weight: 900;
+
+  text-transform: uppercase;
+
+  line-height: 1.1;
+}
+
+.public-brand__texto p {
+  color: #fff;
+
+  letter-spacing: 3px;
+
+  text-transform: uppercase;
+}
+
+/*==========================
+HERO
+==========================*/
+
+.hero {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)),
+    url("../img/banner.jpg");
+
+  background-size: cover;
+
+  background-position: center;
+
+  background-repeat: no-repeat;
+
+  min-height: 650px;
+
+  display: flex;
+
+  align-items: center;
+}
+
+.hero__overlay {
+  width: 100%;
+}
+
+.hero__contenido {
+  max-width: 700px;
+}
+
+.hero__contenido h2 {
+  color: var(--cam-oro);
+
+  font-size: 4rem;
+
+  line-height: 1.1;
+
+  margin-bottom: 1.5rem;
+
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.hero__contenido p {
+  color: white;
+
+  font-size: 1.3rem;
+
+  margin-bottom: 2rem;
+}
+
+.hero__botones {
+  display: flex;
+
+  gap: 1rem;
+
+  flex-wrap: wrap;
+}
+
+.public-btn-outline {
+  background: transparent;
+
+  color: white;
+
+  border: 2px solid var(--cam-oro);
+}
+
+.public-btn-outline:hover {
+  background: var(--cam-oro);
+
+  color: black;
+}
+
+/* MAIN */
+
+.public-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  margin: 3rem auto;
+}
+
+.public-noticias h2,
+.public-promociones h2 {
+  color: var(--cam-blanco);
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.public-noticias h2::after,
+.public-promociones h2::after {
+  content: "";
+  display: block;
+  width: 45px;
+  height: 3px;
+  background: var(--cam-oro);
+  margin-top: 0.5rem;
+}
+
+/* CARDS */
+
+.public-card,
+.public-promo-card {
+  background: linear-gradient(180deg, #161616, #0d0d0d);
+  border: 1px solid var(--cam-borde);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  overflow: hidden;
+}
+
+.public-card {
+  margin-bottom: 2rem;
+}
+
+.public-card__img img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  filter: brightness(0.85);
+}
+
+.public-card__body {
+  padding: 1.5rem;
+}
+
+.public-card__body h3,
+.public-promo-card h3 {
+  color: var(--cam-oro);
+  margin-bottom: 0.8rem;
+}
+
+.public-card__body p,
+.public-promo-card p {
+  color: var(--cam-texto-suave);
+}
+
+/* PROMOS */
+
+.public-promociones {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.public-promociones > h2 {
+  margin-bottom: 0.5rem;
+}
+
+.public-promo-card {
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--cam-borde);
+  border-radius: var(--radio);
+  background: linear-gradient(180deg, #161616, #0d0d0d);
+  box-shadow: var(--sombra);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.public-promo-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--cam-oro);
+}
+
+.public-promo-card__img {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  background: #111;
+}
+
+.public-promo-card__img img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+  padding: 0.6rem;
+  background: #111;
+  transition: transform 0.3s ease;
+}
+
+.public-promo-card:hover .public-promo-card__img img {
+  transform: scale(1.02);
+}
+
+.public-promo-card__body {
+  padding: 1.25rem;
+}
+
+.public-promo-card__body h3 {
+  margin: 0 0 0.65rem;
+  color: var(--cam-oro);
+  font-size: 1.35rem;
+}
+
+.public-promo-descripcion {
+  display: -webkit-box;
+  margin-bottom: 1rem;
+  overflow: hidden;
+  color: var(--cam-texto-suave);
+  line-height: 1.5;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.public-promo-modalidades {
+  margin-top: 1rem;
+}
+
+.public-promo-modalidades h4 {
+  margin-bottom: 0.55rem;
+  color: var(--cam-blanco);
+  font-size: 0.95rem;
+}
+
+.public-modalidad-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--cam-borde);
+}
+
+.public-modalidad-item:last-child {
+  border-bottom: 0;
+}
+
+.public-modalidad-item strong,
+.public-modalidad-item span {
+  display: block;
+}
+
+.public-modalidad-item > div {
+  min-width: 0;
+}
+
+.public-modalidad-item > div > strong {
+  color: var(--cam-blanco);
+  font-size: 0.9rem;
+}
+
+.public-modalidad-item span {
+  margin-top: 0.15rem;
+  color: var(--cam-texto-suave);
+  font-size: 0.75rem;
+}
+
+.public-modalidad-precio {
+  flex: 0 0 auto;
+  color: var(--cam-oro);
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.public-promo-matricula {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 1rem 0 0;
+  padding: 0.8rem;
+  border: 1px solid rgba(255, 180, 0, 0.25);
+  border-radius: 8px;
+  background: rgba(255, 180, 0, 0.08);
+}
+
+.public-promo-matricula span {
+  color: var(--cam-texto-suave);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.public-promo-matricula strong {
+  color: var(--cam-oro);
+  font-size: 0.95rem;
+  text-align: right;
+}
+
+.public-promo-card .public-btn {
+  width: 100%;
+  display: inline-flex;
+  justify-content: center;
+}
+
+.public-btn--todos {
+  width: 100%;
+  display: inline-flex;
+  justify-content: center;
+  margin-top: 0.25rem;
+}
+
+/* BOTONES */
+
+.public-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.3rem;
+  border-radius: 8px;
+  background: var(--cam-oro);
+  color: var(--cam-negro);
+  font-weight: 800;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.public-btn:hover {
+  background: var(--cam-oro-oscuro);
+  transform: translateY(-2px);
+}
+
+/* FOOTER */
+
+.public-footer {
+  background: #030303;
+  border-top: 1px solid rgba(255, 180, 0, 0.35);
+  margin-top: 4rem;
+}
+
+.public-footer__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.public-footer strong {
+  color: var(--cam-oro);
+  font-size: 1.4rem;
+}
+
+.public-footer p {
+  color: var(--cam-texto-suave);
+}
+
+.public-footer__nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.public-footer__nav a {
+  color: var(--cam-texto);
+}
+
+.public-footer__nav a:hover {
+  color: var(--cam-oro);
+}
+
+.public-footer__copy {
+  text-align: center;
+  padding: 1rem;
+  border-top: 1px solid var(--cam-borde);
+  color: var(--cam-texto-suave);
+  font-size: 0.9rem;
+}
+
+/* LOGIN */
+
+.public-card form input,
+.public-card form textarea,
+.public-card form select {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 0.3rem;
+  background: #0b0b0b;
+  border: 1px solid var(--cam-borde);
+  color: var(--cam-texto);
+  border-radius: 8px;
+}
+
+.public-card form input:focus {
+  outline: none;
+  border-color: var(--cam-oro);
+}
+
+/* =====================================================
+   NOSOTROS
+===================================================== */
+
+.public-page {
+  margin: 3rem auto;
+}
+
+.public-about {
+  max-width: 900px;
+  margin: auto;
+}
+
+.public-about h2,
+.public-about h3 {
+  color: var(--cam-oro);
+  margin-bottom: 1rem;
+}
+
+.public-about p {
+  margin-bottom: 1rem;
+  color: var(--cam-texto-suave);
+}
+
+.nosotros-img {
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto 2rem;
+  display: block;
+}
+
+/* =====================================================
+   CORRECCIÓN DEFINITIVA: LISTADO DE CURSOS
+===================================================== */
+
+.public-page {
+  width: min(92%, 1200px);
+  margin: 3rem auto;
+}
+
+.public-cursos-grid {
+  width: 100%;
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 2rem !important;
+  align-items: stretch;
+  overflow: visible !important;
+  height: auto !important;
+  max-height: none !important;
+}
+
+.public-curso-card {
+  position: static !important;
+  width: auto !important;
+  min-width: 0;
+  height: auto !important;
+  max-height: none !important;
+  display: flex !important;
+  flex-direction: column;
+  visibility: visible !important;
+  opacity: 1 !important;
+  transform: none;
+}
+
+.public-curso-card__imagen {
+  width: 100%;
+  height: 230px;
+  overflow: hidden;
+  background: #111;
+}
+
+.public-curso-card__imagen img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+  background: #111;
+  padding: 0.8rem;
+  transition: transform 0.35s ease;
+}
+
+.public-curso-card__body {
+  min-width: 0;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+@media (max-width: 1050px) {
+  .public-cursos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 700px) {
+  .public-cursos-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1100px) {
+  .public-cursos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+@media (max-width: 900px) {
+  .public-promociones {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  .public-promociones > h2,
+  .public-promociones > .public-btn--todos {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 620px) {
+  .public-promociones {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .public-main {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .public-nav {
+    display: none;
+
+    position: absolute;
+
+    top: 82px;
+
+    left: 0;
+
+    right: 0;
+
+    background: #050505;
+
+    border-top: 1px solid var(--cam-borde);
+
+    border-bottom: 1px solid var(--cam-borde);
+
+    flex-direction: column;
+
+    padding: 1.5rem;
+
+    z-index: 100;
+  }
+
+  .public-nav--open {
+    display: flex;
+  }
+
+  .public-header__top {
+    position: relative;
+  }
+
+  .public-header__content {
+    min-height: 280px;
+
+    text-align: center;
+
+    align-items: center;
+  }
+
+  .public-footer__content {
+    flex-direction: column;
+
+    text-align: center;
+
+    gap: 1rem;
+  }
+
+  .public-footer__nav {
+    flex-direction: column;
+  }
+  .hero {
+    min-height: 450px;
+  }
+
+  .hero__contenido {
+    text-align: center;
+  }
+
+  .hero__contenido h2 {
+    font-size: 2.6rem;
+  }
+
+  .hero__botones {
+    justify-content: center;
+  }
+
+  .public-brand {
+    flex-direction: column;
+
+    text-align: center;
+  }
+
+  .public-brand img {
+    width: 110px;
+  }
+}
+
+@media (max-width: 700px) {
+  .public-cursos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .public-curso-card__imagen {
+    height: 220px;
+  }
+
+  .public-curso-card__encabezado,
+  .public-modalidad-card,
+  .public-curso-matricula {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .public-modalidad-valor small {
+    text-align: left;
+  }
+}
+.noticia-detalle {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.noticia-detalle h2,
+.noticia-detalle h3 {
+  color: var(--cam-oro);
+  margin-bottom: 1rem;
+}
+
+.noticia-fecha {
+  color: var(--cam-texto-suave);
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.galeria-miniaturas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.galeria-thumb {
+  border: 1px solid var(--cam-borde);
+  background: #111;
+  padding: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.galeria-thumb img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.galeria-thumb:hover img {
+  transform: scale(1.08);
+}
+
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.92);
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox--activo {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 85vh;
+  border-radius: 12px;
+  box-shadow: var(--sombra);
+}
+
+.lightbox__cerrar,
+.lightbox__nav {
+  position: absolute;
+  border: none;
+  background: transparent;
+  color: var(--cam-oro);
+  cursor: pointer;
+  font-size: 4rem;
+}
+
+.lightbox__cerrar {
+  top: 1rem;
+  right: 2rem;
+}
+
+.lightbox__prev {
+  left: 2rem;
+}
+
+.lightbox__next {
+  right: 2rem;
+}
+
+@media (max-width: 700px) {
+  .lightbox__nav {
+    font-size: 3rem;
+  }
+
+  .lightbox__prev {
+    left: 0.8rem;
+  }
+
+  .lightbox__next {
+    right: 0.8rem;
+  }
+}
+.public-contacto {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.public-contacto h2 {
+  color: var(--cam-oro);
+  margin-bottom: 1rem;
+}
+
+.public-contacto p {
+  color: var(--cam-texto-suave);
+  margin-bottom: 1.5rem;
+}
+
+.public-contacto form input,
+.public-contacto form textarea {
+  width: 100%;
+  padding: 0.9rem;
+  margin: 0.4rem 0 1rem;
+  background: #0b0b0b;
+  border: 1px solid var(--cam-borde);
+  color: var(--cam-texto);
+  border-radius: 8px;
+}
+
+.public-contacto form input:focus,
+.public-contacto form textarea:focus {
+  outline: none;
+  border-color: var(--cam-oro);
+}
+/* ===========================
+   NOSOTROS
+=========================== */
+
+.nosotros-banner {
+  text-align: center;
+  margin: 2rem 0 2.5rem;
+}
+
+.nosotros-banner img {
+  display: inline-block;
+  max-width: 900px;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+}
+/* ===========================
+   REDES SOCIALES
+=========================== */
+
+.public-footer__social {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.public-footer__social a {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+
+  transition: 0.3s;
+}
+
+.public-footer__social a:hover {
+  transform: translateY(-3px);
+  background: var(--cam-oro);
+}
+
+.public-footer__social a {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+  background: transparent;
+
+  transition: transform 0.3s ease;
+}
+
+.public-footer__social a:hover {
+  transform: translateY(-3px);
+}

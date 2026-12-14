@@ -1,0 +1,213 @@
+.banner-promocion {
+    position: relative;
+    overflow: hidden;
+    margin: 3rem auto;
+    padding: 4rem;
+    border-radius: 2rem;
+    background: linear-gradient(135deg, #f59e0b 0%, #dc2626 100%);
+    color: #fff;
+    box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.25);
+}
+
+.banner-promocion::before,
+.banner-promocion::after {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    content: "";
+}
+
+.banner-promocion::before {
+    top: -6rem;
+    right: -6rem;
+    width: 18rem;
+    height: 18rem;
+}
+
+.banner-promocion::after {
+    bottom: -7rem;
+    left: -7rem;
+    width: 20rem;
+    height: 20rem;
+}
+
+.banner-promocion__contenido {
+    position: relative;
+    z-index: 1;
+}
+
+.banner-promocion__badge {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    padding: 0.7rem 1.5rem;
+    border-radius: 999px;
+    background: #fff;
+    color: #dc2626;
+    font-size: 1.3rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.banner-promocion h2 {
+    margin: 0 0 1.5rem;
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+}
+
+.banner-promocion p {
+    max-width: 75rem;
+    margin: 0;
+    font-size: 1.8rem;
+    line-height: 1.6;
+}
+
+.banner-promocion strong {
+    color: #fff7b2;
+}
+
+.banner-promocion__descripcion {
+    margin-top: 1.5rem !important;
+}
+
+.public-modalidad-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 1.3rem 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.public-modalidad-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.public-modalidad-info span {
+    color: #6b7280;
+}
+
+.public-modalidad-precio {
+    font-size: 1.8rem;
+    white-space: nowrap;
+}
+
+.public-precio-oferta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.35rem;
+    min-width: 17rem;
+    padding: 1rem 1.2rem;
+    border: 1px solid #fbbf24;
+    border-radius: 1rem;
+    background: #fff7ed;
+}
+
+.public-precio-oferta__badge {
+    padding: 0.3rem 0.75rem;
+    border-radius: 999px;
+    background: #dc2626;
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.public-precio-oferta__anterior {
+    color: #6b7280;
+    font-size: 1.4rem;
+    text-decoration: line-through;
+    text-decoration-thickness: 2px;
+}
+
+.public-precio-oferta__actual {
+    color: #dc2626;
+    font-size: 2rem;
+    font-weight: 900;
+    white-space: nowrap;
+}
+
+.public-precio-oferta__detalle {
+    max-width: 20rem;
+    color: #92400e;
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.35;
+    text-align: right;
+}
+
+.public-cursos {
+    padding-top: 3rem;
+    padding-bottom: 5rem;
+}
+
+.public-cursos__encabezado {
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.public-cursos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 32rem), 1fr));
+    gap: 2.5rem;
+}
+
+.public-curso-card {
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+    border-radius: 1.6rem;
+    background: #fff;
+    box-shadow: 0 0.8rem 2.5rem rgba(15, 23, 42, 0.08);
+}
+
+.public-curso-card__imagen {
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+}
+
+.public-curso-card__imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.public-curso-card__contenido {
+    padding: 2rem;
+}
+
+.public-curso-card__especialidad {
+    display: inline-block;
+    margin-bottom: 0.8rem;
+    color: #b45309;
+    font-size: 1.2rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.public-estado-vacio {
+    padding: 3rem;
+    border-radius: 1rem;
+    background: #f3f4f6;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .banner-promocion {
+        padding: 2.5rem 2rem;
+    }
+
+    .public-modalidad-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .public-precio-oferta {
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .public-precio-oferta__detalle {
+        text-align: left;
+    }
+}

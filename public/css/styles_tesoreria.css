@@ -1,0 +1,452 @@
+/* TESORERÍA */
+
+.tesoreria-page {
+  width: 100%;
+  padding: 3rem;
+}
+
+.tesoreria-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.tesoreria-header h1 {
+  margin: 0.4rem 0;
+  text-align: left;
+}
+
+.tesoreria-header p {
+  margin: 0;
+  color: #64748b;
+}
+
+.tesoreria-eyebrow {
+  color: #7c3aed;
+  font-size: 1.15rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.tesoreria-back {
+  display: inline-block;
+  margin-bottom: 0.8rem;
+  color: #64748b;
+  font-weight: 800;
+}
+
+.tesoreria-alert {
+  margin-bottom: 1.5rem;
+  padding: 1.2rem 1.5rem;
+  border-radius: 1rem;
+  font-weight: 700;
+}
+
+.tesoreria-alert--error {
+  border: 1px solid #fecaca;
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.tesoreria-alert--success {
+  border: 1px solid #bbf7d0;
+  background: #dcfce7;
+  color: #166534;
+}
+
+.tesoreria-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  padding: 2.4rem;
+  border-radius: 1.4rem;
+  background: linear-gradient(135deg, #111827, #312e81);
+  color: #ffffff;
+}
+
+.tesoreria-total span,
+.tesoreria-total strong {
+  display: block;
+}
+
+.tesoreria-total > div > span {
+  color: #c7d2fe;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.tesoreria-total strong {
+  margin-top: 0.5rem;
+  font-size: 3.5rem;
+}
+
+.tesoreria-total__icon {
+  font-size: 5rem;
+}
+
+.tesoreria-cuentas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(26rem, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.tesoreria-cuenta-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 1.8rem;
+  border: 1px solid #e2e8f0;
+  border-top: 5px solid #64748b;
+  border-radius: 1.3rem;
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 0.5rem 1.6rem rgba(15, 23, 42, 0.07);
+}
+
+.tesoreria-cuenta-card--caja_operativa {
+  border-top-color: #16a34a;
+}
+
+.tesoreria-cuenta-card--contingencia {
+  border-top-color: #2563eb;
+}
+
+.tesoreria-cuenta-card--inversion {
+  border-top-color: #9333ea;
+}
+
+.tesoreria-cuenta-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tesoreria-cuenta-card__icon {
+  width: 4.5rem;
+  height: 4.5rem;
+  display: grid;
+  place-items: center;
+  border-radius: 1rem;
+  background: #f1f5f9;
+  font-size: 2.5rem;
+}
+
+.tesoreria-cuenta-card__type {
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #64748b;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.tesoreria-cuenta-card h2 {
+  margin: 1.3rem 0 0.5rem;
+  text-align: left;
+}
+
+.tesoreria-cuenta-card p {
+  min-height: 4.5rem;
+  color: #64748b;
+}
+
+.tesoreria-cuenta-card__saldo {
+  margin: 1.3rem 0;
+  padding: 1.2rem;
+  border-radius: 1rem;
+  background: #f8fafc;
+}
+
+.tesoreria-cuenta-card__saldo span,
+.tesoreria-cuenta-card__saldo strong {
+  display: block;
+}
+
+.tesoreria-cuenta-card__saldo span {
+  color: #64748b;
+}
+
+.tesoreria-cuenta-card__saldo strong {
+  margin-top: 0.3rem;
+  font-size: 2.3rem;
+}
+
+.tesoreria-cuenta-card__link {
+  margin-top: auto;
+  color: #2563eb;
+  font-weight: 800;
+}
+
+.tesoreria-panel,
+.tesoreria-operation-card,
+.tesoreria-transfer-card {
+  padding: 2rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 1.3rem;
+  background: #ffffff;
+  box-shadow: 0 0.5rem 1.6rem rgba(15, 23, 42, 0.07);
+}
+
+.tesoreria-panel__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.tesoreria-panel__header h2,
+.tesoreria-operation-card h2 {
+  margin: 0;
+  text-align: left;
+}
+
+.tesoreria-panel__header p {
+  margin: 0.4rem 0 0;
+  color: #64748b;
+}
+
+.tesoreria-movimientos {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.tesoreria-movimiento {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  background: #f8fafc;
+}
+
+.tesoreria-movimiento__icon {
+  width: 4rem;
+  height: 4rem;
+  flex: 0 0 4rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.tesoreria-movimiento__icon--entrada {
+  background: #dcfce7;
+}
+
+.tesoreria-movimiento__icon--salida {
+  background: #fee2e2;
+}
+
+.tesoreria-movimiento__info strong,
+.tesoreria-movimiento__info span,
+.tesoreria-movimiento__monto strong,
+.tesoreria-movimiento__monto small {
+  display: block;
+}
+
+.tesoreria-movimiento__info span {
+  color: #64748b;
+  font-size: 1.15rem;
+}
+
+.tesoreria-movimiento__monto {
+  margin-left: auto;
+  text-align: right;
+}
+
+.monto-entrada {
+  color: #15803d;
+}
+
+.monto-salida {
+  color: #b91c1c;
+}
+
+.tesoreria-saldo-detalle {
+  padding: 1.2rem 1.6rem;
+  border-radius: 1rem;
+  background: #0f172a;
+  color: #ffffff;
+  text-align: right;
+}
+
+.tesoreria-saldo-detalle span,
+.tesoreria-saldo-detalle strong {
+  display: block;
+}
+
+.tesoreria-saldo-detalle strong {
+  margin-top: 0.3rem;
+  font-size: 2.5rem;
+}
+
+.tesoreria-operaciones-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.tesoreria-operation-card input,
+.tesoreria-operation-card select,
+.tesoreria-operation-card textarea,
+.tesoreria-transfer-card input,
+.tesoreria-transfer-card select,
+.tesoreria-transfer-card textarea {
+  max-width: none;
+}
+
+.tesoreria-operation-card--entrada {
+  border-top: 5px solid #16a34a;
+}
+
+.tesoreria-operation-card--salida {
+  border-top: 5px solid #dc2626;
+}
+
+.tesoreria-periodo-form {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.tesoreria-periodo-form input {
+  margin: 0;
+}
+
+.tesoreria-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.tesoreria-table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  box-shadow: none;
+}
+
+.tesoreria-table th,
+.tesoreria-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.tesoreria-table th {
+  color: #64748b;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+}
+
+.tesoreria-table td small {
+  display: block;
+  margin-top: 0.25rem;
+  color: #94a3b8;
+}
+
+.tesoreria-chip {
+  display: inline-block;
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.tesoreria-chip--entrada {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.tesoreria-chip--salida {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.tesoreria-transfer-card {
+  max-width: 75rem;
+  margin: 0 auto;
+}
+
+.tesoreria-transfer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: end;
+  margin-bottom: 1.5rem;
+}
+
+.tesoreria-transfer-arrow {
+  padding-bottom: 1.2rem;
+  color: #7c3aed;
+  font-size: 3rem;
+  font-weight: 900;
+}
+
+.tesoreria-transfer-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.tesoreria-empty {
+  padding: 3rem 1rem;
+  color: #64748b;
+  text-align: center;
+}
+
+.tesoreria-empty span {
+  display: block;
+  margin-bottom: 0.8rem;
+  font-size: 3.5rem;
+}
+
+@media (max-width: 900px) {
+  .tesoreria-operaciones-grid,
+  .tesoreria-transfer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tesoreria-transfer-arrow {
+    padding: 0;
+    text-align: center;
+    transform: rotate(90deg);
+  }
+}
+
+@media (max-width: 700px) {
+  .tesoreria-page {
+    padding: 1.5rem;
+  }
+
+  .tesoreria-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .tesoreria-movimiento {
+    align-items: flex-start;
+  }
+
+  .tesoreria-movimiento__monto {
+    margin-left: 0;
+    text-align: left;
+  }
+
+  .tesoreria-periodo-form {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

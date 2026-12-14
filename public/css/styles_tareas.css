@@ -1,0 +1,748 @@
+.tareas-page {
+  width: 100%;
+  padding: 3rem;
+}
+
+.tareas-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.tareas-header h1 {
+  margin: 0;
+  text-align: left;
+}
+
+.tareas-header p {
+  margin: 0.6rem 0 0;
+  color: #64748b;
+}
+
+.tareas-resumen {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.tarea-resumen-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.8rem;
+  border-radius: 1.2rem;
+  color: #0f172a;
+  box-shadow: 0 0.4rem 1.4rem rgba(15, 23, 42, 0.08);
+}
+
+.tarea-resumen-card span {
+  font-weight: 700;
+}
+
+.tarea-resumen-card strong {
+  font-size: 2.6rem;
+}
+
+.tarea-resumen-card--pendiente {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+}
+
+.tarea-resumen-card--proceso {
+  background: #eff6ff;
+  border: 1px solid #93c5fd;
+}
+
+.tarea-resumen-card--finalizada {
+  background: #ecfdf5;
+  border: 1px solid #86efac;
+}
+
+.tarea-resumen-card--vencida {
+  background: #fff1f2;
+  border: 1px solid #fda4af;
+}
+
+.tareas-filtros {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.tareas-filtros a {
+  padding: 0.8rem 1.4rem;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #475569;
+  font-weight: 700;
+  border: 1px solid #cbd5e1;
+}
+
+.tareas-filtros a:hover,
+.tareas-filtros a.activo {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.tareas-tablero {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(28rem, 1fr));
+  gap: 1.8rem;
+  align-items: start;
+}
+
+.tareas-columna {
+  min-width: 0;
+  padding: 1.4rem;
+  border-radius: 1.4rem;
+  background: #e2e8f0;
+}
+
+.tareas-columna--pendiente {
+  background: #f1f5f9;
+}
+
+.tareas-columna--proceso {
+  background: #dbeafe;
+}
+
+.tareas-columna--finalizada {
+  background: #dcfce7;
+}
+
+.tareas-columna__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.3rem;
+}
+
+.tareas-columna__header h2 {
+  margin: 0;
+  font-size: 1.9rem;
+  text-align: left;
+}
+
+.tareas-columna__header span {
+  min-width: 3rem;
+  height: 3rem;
+  display: grid;
+  place-items: center;
+  padding: 0 0.7rem;
+  border-radius: 999px;
+  background: #ffffff;
+  font-weight: 700;
+}
+
+.tareas-columna__contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.tareas-vacio {
+  padding: 3rem 1.5rem;
+  border: 2px dashed rgba(100, 116, 139, 0.4);
+  border-radius: 1rem;
+  color: #64748b;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.tarea-postit {
+  position: relative;
+  padding: 1.6rem;
+  border-radius: 0.8rem;
+  background: #fff9c4;
+  border-left: 0.6rem solid #eab308;
+  box-shadow:
+    0 0.5rem 1.2rem rgba(15, 23, 42, 0.12),
+    0 0.1rem 0.2rem rgba(15, 23, 42, 0.1);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.tarea-postit:hover {
+  transform: translateY(-2px) rotate(-0.2deg);
+  box-shadow:
+    0 0.8rem 1.8rem rgba(15, 23, 42, 0.16),
+    0 0.1rem 0.3rem rgba(15, 23, 42, 0.1);
+}
+
+.tarea-postit--alta {
+  background: #ffe4e6;
+  border-left-color: #e11d48;
+}
+
+.tarea-postit--media {
+  background: #fef9c3;
+  border-left-color: #eab308;
+}
+
+.tarea-postit--baja {
+  background: #dcfce7;
+  border-left-color: #16a34a;
+}
+
+.tarea-postit--vencida {
+  outline: 0.3rem solid rgba(220, 38, 38, 0.35);
+}
+
+.tarea-postit__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.tarea-tipo {
+  display: inline-block;
+  color: #475569;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.tarea-vencida {
+  display: inline-block;
+  margin-left: 0.5rem;
+  color: #b91c1c;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.tarea-prioridad {
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  font-size: 1.15rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.tarea-prioridad--alta {
+  color: #991b1b;
+  background: #fecaca;
+}
+
+.tarea-prioridad--media {
+  color: #854d0e;
+  background: #fde68a;
+}
+
+.tarea-prioridad--baja {
+  color: #166534;
+  background: #bbf7d0;
+}
+
+.tarea-postit h3 {
+  margin: 0 0 0.8rem;
+  color: #0f172a;
+  font-size: 1.9rem;
+  text-align: left;
+}
+
+.tarea-descripcion {
+  margin-bottom: 1.2rem;
+  color: #334155;
+  line-height: 1.5;
+}
+
+.tarea-datos {
+  margin: 1.2rem 0;
+  padding: 1rem;
+  border-radius: 0.7rem;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.tarea-datos p {
+  margin: 0.35rem 0;
+  color: #334155;
+  font-size: 1.35rem;
+}
+
+.tarea-postit__acciones {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.2rem;
+}
+
+.tarea-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 3.6rem;
+  padding: 0.7rem 1.2rem;
+  border-radius: 0.7rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.tarea-btn--abrir {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.tarea-btn--editar {
+  background: #ffffff;
+  color: #334155;
+  border: 1px solid #94a3b8;
+}
+
+.tarea-cambiar-estado {
+  margin: 0;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(100, 116, 139, 0.25);
+}
+
+.tarea-cambiar-estado label {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+.tarea-estado-control {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.7rem;
+}
+
+.tarea-estado-control select {
+  max-width: none;
+  margin: 0;
+  padding: 0.7rem;
+  font-size: 1.3rem;
+}
+
+.tarea-estado-control button {
+  min-height: auto;
+  padding: 0.7rem 1rem;
+  font-size: 1.25rem;
+}
+
+@media (max-width: 1250px) {
+  .tareas-tablero {
+    grid-template-columns: repeat(2, minmax(28rem, 1fr));
+  }
+
+  .tareas-resumen {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .tareas-page {
+    padding: 1.5rem;
+  }
+
+  .tareas-tablero,
+  .tareas-resumen {
+    grid-template-columns: 1fr;
+  }
+
+  .tareas-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .tareas-header .btn {
+    align-self: flex-start;
+  }
+}
+/* =========================================
+   FORMULARIO DE TAREAS
+========================================= */
+
+.tareas-form-page {
+  width: 100%;
+  padding: 3rem;
+}
+
+.tareas-form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.tareas-form-header h1 {
+  margin: 0;
+  text-align: left;
+}
+
+.tareas-form-header p {
+  margin: 0.6rem 0 0;
+  color: #64748b;
+}
+
+.tarea-form-card {
+  max-width: 110rem;
+  margin: 0 auto;
+  padding: 2.5rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 1.4rem;
+  background: #ffffff;
+  box-shadow: 0 0.4rem 1.4rem rgba(15, 23, 42, 0.08);
+}
+
+.tarea-form-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(28rem, 0.8fr);
+  gap: 3rem;
+}
+
+.tarea-form-main,
+.tarea-form-aside {
+  min-width: 0;
+}
+
+.tarea-form-card input,
+.tarea-form-card select,
+.tarea-form-card textarea {
+  max-width: none;
+}
+
+.tarea-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.tarea-form-help {
+  margin: -0.8rem 0 1.5rem;
+  color: #64748b;
+  font-size: 1.3rem;
+}
+
+.tarea-form-aside {
+  padding: 2rem;
+  border-radius: 1rem;
+  background: #f8fafc;
+  border: 1px solid #dbe3ec;
+}
+
+.tarea-form-aside h2 {
+  margin: 0 0 1rem;
+  text-align: left;
+}
+
+.tarea-form-aside > p {
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.tarea-form-info {
+  margin-top: 1rem;
+  padding: 1.4rem;
+  border-left: 4px solid #2563eb;
+  border-radius: 0.7rem;
+  background: #eff6ff;
+}
+
+.tarea-form-info p {
+  margin: 0.6rem 0 0;
+  font-size: 1.35rem;
+}
+
+.tarea-form-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+@media (max-width: 900px) {
+  .tareas-form-page {
+    padding: 1.5rem;
+  }
+
+  .tarea-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .tarea-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .tarea-form-card {
+    padding: 1.5rem;
+  }
+}
+/* =========================================
+   DETALLE DE TAREA
+========================================= */
+
+.tarea-detalle-page {
+  width: 100%;
+  padding: 3rem;
+}
+
+.tarea-detalle-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.tarea-volver {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: #64748b;
+  font-weight: 700;
+}
+
+.tarea-detalle-header h1 {
+  margin: 0 0 1rem;
+  text-align: left;
+}
+
+.tarea-detalle-etiquetas {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.tarea-estado-badge,
+.tarea-tipo-badge,
+.tarea-vencida-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.tarea-estado-badge--pendiente {
+  color: #475569;
+  background: #e2e8f0;
+}
+
+.tarea-estado-badge--en_proceso {
+  color: #1d4ed8;
+  background: #dbeafe;
+}
+
+.tarea-estado-badge--finalizada {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.tarea-tipo-badge {
+  color: #6b21a8;
+  background: #f3e8ff;
+}
+
+.tarea-vencida-badge {
+  color: #991b1b;
+  background: #fee2e2;
+}
+
+.tarea-detalle-acciones {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.tarea-detalle-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(28rem, 0.8fr);
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.tarea-detalle-grid--inferior {
+  grid-template-columns: minmax(28rem, 0.7fr) minmax(0, 1.3fr);
+}
+
+.tarea-detalle-card {
+  min-width: 0;
+  padding: 2.2rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 1.4rem;
+  background: #ffffff;
+  box-shadow: 0 0.4rem 1.4rem rgba(15, 23, 42, 0.08);
+}
+
+.tarea-detalle-card h2 {
+  margin: 0 0 1.5rem;
+  text-align: left;
+}
+
+.tarea-descripcion-completa {
+  color: #334155;
+  font-size: 1.6rem;
+  line-height: 1.7;
+}
+
+.tarea-sin-datos {
+  color: #64748b;
+  font-style: italic;
+}
+
+.tarea-modulo-relacionado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-left: 4px solid #2563eb;
+  border-radius: 0.8rem;
+  background: #eff6ff;
+}
+
+.tarea-modulo-relacionado p {
+  margin: 0.5rem 0 0;
+  color: #475569;
+}
+
+.tarea-meta-lista {
+  margin: 0;
+}
+
+.tarea-meta-lista > div {
+  padding: 1rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.tarea-meta-lista > div:last-child {
+  border-bottom: 0;
+}
+
+.tarea-meta-lista dt {
+  margin-bottom: 0.4rem;
+  color: #64748b;
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.tarea-meta-lista dd {
+  margin: 0;
+  color: #0f172a;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.tarea-meta-lista small {
+  display: block;
+  margin-top: 0.3rem;
+  color: #64748b;
+  font-size: 1.25rem;
+  font-weight: 400;
+}
+
+.texto-vencido {
+  color: #b91c1c !important;
+}
+
+.tarea-estado-form {
+  margin: 0;
+}
+
+.tarea-estado-form select {
+  max-width: none;
+}
+
+.tarea-timeline {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.tarea-timeline::before {
+  content: "";
+  position: absolute;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  left: 0.6rem;
+  width: 2px;
+  background: #cbd5e1;
+}
+
+.tarea-timeline-item {
+  position: relative;
+  padding: 0 0 2rem 1.5rem;
+}
+
+.tarea-timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.tarea-timeline-punto {
+  position: absolute;
+  top: 0.4rem;
+  left: -1.8rem;
+  width: 1.2rem;
+  height: 1.2rem;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  background: #2563eb;
+  box-shadow: 0 0 0 2px #93c5fd;
+}
+
+.tarea-timeline-contenido {
+  padding: 1.2rem;
+  border-radius: 0.8rem;
+  background: #f8fafc;
+}
+
+.tarea-timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.tarea-timeline-header time {
+  color: #64748b;
+  font-size: 1.2rem;
+}
+
+.tarea-timeline-contenido p {
+  margin: 0.6rem 0 0;
+  color: #475569;
+  font-size: 1.35rem;
+}
+
+@media (max-width: 900px) {
+  .tarea-detalle-page {
+    padding: 1.5rem;
+  }
+
+  .tarea-detalle-grid,
+  .tarea-detalle-grid--inferior {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .tarea-detalle-card {
+    padding: 1.5rem;
+  }
+
+  .tarea-detalle-acciones a {
+    flex: 1;
+  }
+}

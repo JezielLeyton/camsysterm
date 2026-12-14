@@ -1,0 +1,383 @@
+.horario-profesor-page {
+  width: 100%;
+  padding: 2rem;
+}
+
+.horario-selector {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.horario-selector h1 {
+  margin: 0;
+  text-align: left;
+}
+
+.horario-selector p {
+  margin: 0.6rem 0 0;
+  color: #64748b;
+}
+
+.horario-selector form {
+  width: min(100%, 36rem);
+  margin: 0;
+}
+
+.horario-selector select {
+  max-width: none;
+  margin-bottom: 0;
+}
+
+.horario-vacio {
+  padding: 5rem 2rem;
+  border-radius: 1.4rem;
+  background: #ffffff;
+  text-align: center;
+  box-shadow: 0 0.4rem 1.4rem rgba(15, 23, 42, 0.08);
+}
+
+.horario-vacio__icono {
+  font-size: 5rem;
+}
+
+.horario-documento {
+  max-width: 110rem;
+  margin: 0 auto;
+  padding: 3rem;
+  border-radius: 1.4rem;
+  background: #ffffff;
+  box-shadow: 0 0.4rem 1.4rem rgba(15, 23, 42, 0.08);
+}
+
+.horario-documento__encabezado {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr) 9rem;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid #0f172a;
+}
+
+.horario-logo,
+.horario-encabezado__espacio {
+  width: 9rem;
+  min-width: 9rem;
+}
+
+.horario-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.horario-logo img {
+  display: block;
+  width: 7.5rem !important;
+  max-width: 7.5rem !important;
+  height: auto !important;
+  object-fit: contain;
+}
+
+.horario-titulo {
+  min-width: 0;
+  text-align: center;
+}
+
+.horario-titulo h1,
+.horario-titulo h2 {
+  margin: 0;
+  text-align: center;
+}
+
+.horario-titulo h1 {
+  color: #ffb400;
+  font-size: 2.8rem;
+}
+
+.horario-titulo h2 {
+  margin-top: 0.5rem;
+  font-size: 2.1rem;
+}
+
+.horario-titulo p {
+  margin: 0.4rem 0 0;
+  color: #64748b;
+}
+
+.profesor-ficha {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 2rem;
+  margin: 2rem 0;
+  padding: 1.8rem;
+  border: 1px solid #dbe3ec;
+  border-radius: 1rem;
+  background: #f8fafc;
+}
+
+.profesor-ficha h3 {
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.profesor-ficha p {
+  margin: 0.4rem 0;
+}
+
+.profesor-especialidades ul {
+  margin: 0.8rem 0 0;
+  padding-left: 2rem;
+}
+
+.profesor-resumen {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.profesor-resumen div {
+  padding: 1.2rem;
+  border-radius: 0.8rem;
+  background: #ffffff;
+  text-align: center;
+}
+
+.profesor-resumen span {
+  display: block;
+  color: #64748b;
+  font-size: 1.3rem;
+}
+
+.profesor-resumen strong {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 2.4rem;
+}
+
+.horario-acciones {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.horario-tabla-contenedor {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.horario-tabla {
+  width: 100%;
+  min-width: 95rem;
+  margin: 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+  box-shadow: none;
+}
+
+.horario-tabla th,
+.horario-tabla td {
+  padding: 0.6rem;
+  border: 1px solid #cbd5e1;
+  white-space: normal;
+  vertical-align: top;
+}
+
+.horario-tabla thead th {
+  background: #0f172a;
+  color: #ffffff;
+  text-align: center;
+}
+
+.horario-columna-hora {
+  width: 7rem;
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+  text-align: center !important;
+}
+
+.horario-tabla tbody td {
+  height: 7.5rem;
+  background: #ffffff;
+}
+
+.horario-clase {
+  margin-bottom: 0.4rem;
+  padding: 0.5rem;
+  border-left: 4px solid #2563eb;
+  border-radius: 0.5rem;
+  background: #eaf3ff;
+  color: #0f172a;
+  line-height: 1.25;
+}
+
+.horario-clase strong,
+.horario-clase span,
+.horario-clase small {
+  display: block;
+}
+
+.horario-clase strong {
+  font-size: 1.2rem;
+}
+
+.horario-clase span,
+.horario-clase small {
+  font-size: 1.1rem;
+}
+
+.horario-observaciones {
+  margin-top: 2.5rem;
+}
+
+.horario-observaciones h3 {
+  text-align: left;
+}
+
+.linea-observacion {
+  height: 2.8rem;
+  border-bottom: 1px solid #94a3b8;
+}
+
+.horario-firmas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8rem;
+  margin-top: 6rem;
+}
+
+.horario-firmas div {
+  text-align: center;
+}
+
+.horario-firmas span {
+  display: block;
+  border-top: 1px solid #0f172a;
+}
+
+.horario-firmas p {
+  margin-top: 0.8rem;
+}
+
+.horario-documento__footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid #cbd5e1;
+  color: #64748b;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .horario-profesor-page {
+    padding: 1rem;
+  }
+
+  .profesor-ficha {
+    grid-template-columns: 1fr;
+  }
+
+  .horario-documento {
+    padding: 1.5rem;
+  }
+
+  .horario-documento__encabezado {
+    grid-template-columns: 7rem minmax(0, 1fr) 7rem;
+  }
+
+  .horario-logo,
+  .horario-encabezado__espacio {
+    width: 7rem;
+    min-width: 7rem;
+  }
+
+  .horario-logo img {
+    width: 6rem !important;
+    max-width: 6rem !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .horario-documento__encabezado {
+    grid-template-columns: 5.5rem minmax(0, 1fr) 5.5rem;
+  }
+
+  .horario-logo,
+  .horario-encabezado__espacio {
+    width: 5.5rem;
+    min-width: 5.5rem;
+  }
+
+  .horario-logo img {
+    width: 4.8rem !important;
+    max-width: 4.8rem !important;
+  }
+
+  .horario-titulo h1 {
+    font-size: 2rem;
+  }
+
+  .horario-titulo h2 {
+    font-size: 1.6rem;
+  }
+
+  .profesor-resumen {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff;
+  }
+
+  .sidebar,
+  .topbar,
+  .no-print {
+    display: none !important;
+  }
+
+  .dashboard-layout,
+  .main-panel {
+    display: block;
+  }
+
+  .horario-profesor-page {
+    padding: 0;
+  }
+
+  .horario-documento {
+    max-width: none;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .horario-documento__encabezado {
+    grid-template-columns: 70px minmax(0, 1fr) 70px;
+  }
+
+  .horario-logo,
+  .horario-encabezado__espacio {
+    width: 70px;
+    min-width: 70px;
+  }
+
+  .horario-logo img {
+    width: 60px !important;
+    max-width: 60px !important;
+  }
+
+  .horario-tabla {
+    min-width: 0;
+    font-size: 8px;
+  }
+
+  .horario-tabla tbody td {
+    height: 42px;
+  }
+}

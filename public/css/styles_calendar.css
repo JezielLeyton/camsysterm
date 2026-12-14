@@ -1,0 +1,269 @@
+/* =========================================
+   CALENDARIO SEMANAL
+========================================= */
+
+.calendar-page {
+  width: 100%;
+  max-width: 100%;
+  padding: 2rem;
+}
+
+.calendar-page__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.calendar-page h1 {
+  margin: 0;
+  text-align: left;
+}
+
+.calendar-page__header p {
+  margin: 0.6rem 0 0;
+  color: #64748b;
+}
+
+.calendar-filter {
+  width: min(100%, 32rem);
+}
+
+.calendar-filter label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.calendar-filter select {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+/*
+ * Este contenedor tendrá el scroll horizontal.
+ */
+.calendar {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  border: 1px solid #dbe3ec;
+  border-radius: 1rem;
+  background: #ffffff;
+  box-shadow: 0 0.4rem 1.4rem rgba(15, 23, 42, 0.08);
+}
+
+/*
+ * 70 px para las horas +
+ * 7 columnas de 125 px.
+ */
+.calendar-inner {
+  min-width: 945px;
+}
+
+/* ENCABEZADO */
+
+.calendar-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: 70px minmax(875px, 1fr);
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.calendar-corner {
+  min-width: 70px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-right: 1px solid #334155;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.days-header {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(125px, 1fr));
+}
+
+.day-header {
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-right: 1px solid #334155;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.day-header:last-child {
+  border-right: none;
+}
+
+/* CUERPO */
+
+.calendar-body {
+  display: flex;
+  align-items: stretch;
+}
+
+.hours {
+  position: sticky;
+  left: 0;
+  z-index: 15;
+  width: 70px;
+  min-width: 70px;
+  flex: 0 0 70px;
+  background: #f8fafc;
+  border-right: 1px solid #dbe3ec;
+}
+
+.hour {
+  height: 60px;
+  padding: 0.6rem;
+  border-bottom: 1px solid #dbe3ec;
+  color: #475569;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.grid {
+  min-width: 875px;
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(125px, 1fr));
+  position: relative;
+}
+
+.day {
+  position: relative;
+  min-width: 125px;
+  height: 840px;
+  border-right: 1px solid #dbe3ec;
+}
+
+.day:last-child {
+  border-right: none;
+}
+
+.slot {
+  height: 60px;
+  border-bottom: 1px solid #edf2f7;
+}
+
+/* EVENTOS */
+
+.event {
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  z-index: 5;
+  min-height: 30px;
+  padding: 0.5rem;
+  overflow: hidden;
+  border-radius: 0.7rem;
+  color: #ffffff;
+  font-size: 1.1rem;
+  line-height: 1.25;
+  box-shadow: 0 0.2rem 0.6rem rgba(15, 23, 42, 0.2);
+}
+
+.event strong,
+.event span {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.event strong {
+  margin-bottom: 0.2rem;
+}
+
+/* =========================================
+   NOTEBOOK
+========================================= */
+
+@media (max-width: 1200px) {
+  .calendar-page {
+    padding: 1.5rem;
+  }
+
+  .calendar-inner {
+    min-width: 840px;
+  }
+
+  .calendar-header {
+    grid-template-columns: 65px minmax(775px, 1fr);
+  }
+
+  .calendar-corner,
+  .hours {
+    width: 65px;
+    min-width: 65px;
+    flex-basis: 65px;
+  }
+
+  .days-header,
+  .grid {
+    min-width: 775px;
+    grid-template-columns: repeat(7, minmax(110px, 1fr));
+  }
+
+  .day {
+    min-width: 110px;
+  }
+
+  .event {
+    font-size: 1rem;
+  }
+}
+
+/* =========================================
+   TABLET Y MÓVIL
+========================================= */
+
+@media (max-width: 768px) {
+  .calendar-page {
+    padding: 1rem;
+  }
+
+  .calendar-page__header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .calendar-filter {
+    width: 100%;
+  }
+
+  .calendar-inner {
+    min-width: 770px;
+  }
+
+  .calendar-header {
+    grid-template-columns: 63px minmax(707px, 1fr);
+  }
+
+  .calendar-corner,
+  .hours {
+    width: 63px;
+    min-width: 63px;
+    flex-basis: 63px;
+  }
+
+  .days-header,
+  .grid {
+    min-width: 707px;
+    grid-template-columns: repeat(7, minmax(101px, 1fr));
+  }
+
+  .day {
+    min-width: 101px;
+  }
+}

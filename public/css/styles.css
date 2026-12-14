@@ -1,0 +1,94 @@
+:root {
+  --blanco: #ffffff;
+  --grisClaro: #dfe9f3;
+}
+html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+}
+body {
+    font-family: 'Krub', sans-serif;
+    margin: 0;
+    background-image: linear-gradient(
+    to top,
+    var(--grisClaro) 0%,
+    var(--blanco) 100%
+  );
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+h1 {
+  font-size: 3.8rem;
+}
+h2 {
+  font-size: 2.8rem;
+}
+h3 {
+  font-size: 1.8rem;
+}
+p, nav a, a, th, tr, td, ul, li, form {
+  font-size: 1.6rem;
+}
+h1,
+h2,
+h3 {
+  text-align: center;
+}
+.card {
+            display: inline-block;
+            padding: 20px;
+            margin: 15px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            width: 220px;
+        }
+        a {
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    background: #212121;
+    color: white;
+    padding: 15px 0;
+}
+
+.logo {
+    margin: 0;
+}
+
+.nav {
+    margin-top: 10px;
+}
+
+.nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    background: #212121;
+    color: white;
+}
+
+

@@ -1,0 +1,14 @@
+# Variables de entorno
+.env
+
+# Dependencias de Composer
+/vendor/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Archivos temporales
+/storage/
