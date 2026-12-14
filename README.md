@@ -289,20 +289,28 @@ DB_CHARSET=utf8mb4
 # 🚀 Instalación
 
 ```bash
-git clone https://github.com/JezielLeyton/cam_system.git
+git clone https://github.com/JezielLeyton/camsysterm.git
 
-cd cam_system
+cd camsysterm
 
 composer install
 
 cp .env.example .env
 ```
 
-Importar la base de datos:
+Completa en `.env` los datos de conexión a MySQL (`DB_HOST`, `DB_NAME`, `DB_USER`, `DB_PASSWORD` y `DB_CHARSET`). Usa `utf8mb4` como charset.
 
-```bash
-mysql -u root -p academia_musica < sql/estructura.sql
-```
+La aplicación requiere PHP 8, Composer, MySQL 8 y extensiones PHP para PDO MySQL, Dompdf y procesamiento de imágenes (GD o Imagick).
+
+## Estado del esquema de base de datos
+
+El archivo disponible es `sql/estructura_academia_musica.sql`. Es un volcado parcial y no contiene todas las tablas requeridas por los módulos actuales, por lo que no permite instalar el sistema completo desde cero. El esquema debe completarse y validarse antes de poder documentar una instalación local reproducible.
+
+El volcado contiene instrucciones `DROP TABLE IF EXISTS`. No lo importes sobre una base con datos que quieras conservar; úsalo únicamente en una base de pruebas desechable.
+
+## Scripts SQL
+
+`sql/reset_finanzas_produccion.sql` se conserva en el repositorio. **Es un script destructivo:** elimina datos de cuentas, pagos, gastos, cierres y otros movimientos financieros, y reinicia saldos. No forma parte de la instalación y no debe ejecutarse como migración ni contra una base con datos que deban conservarse.
 
 ---
 
@@ -370,6 +378,4 @@ El proyecto busca integrar en una sola plataforma la gestión académica, admini
 
 Analista de Sistemas
 
-GitHub
-
-https://github.com/JezielLeyton
+[Repositorio en GitHub](https://github.com/JezielLeyton/camsysterm)
